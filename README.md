@@ -1,4 +1,4 @@
-# Tiptap Document Pagination Editor
+# Document Pagination Editor
 
 A document editor with real time visual pagination built with Tiptap, Next.js, and React. It is designed for legal professionals who need to see exactly how their documents will appear when printed.
 
